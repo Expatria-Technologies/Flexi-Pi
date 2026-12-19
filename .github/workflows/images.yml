@@ -36,7 +36,7 @@ jobs:
       run: make image board=${{ matrix.board }}
 
     - name: Archive image artifacts
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       with:
         name: Flexi-Pi board=${{ matrix.board }}
         path: |
@@ -49,7 +49,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Download artifacts from matrix
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           merge-multiple: true
     
